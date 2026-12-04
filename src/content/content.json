@@ -45,23 +45,23 @@
   ],
   "projects": [
     {
-      "slug": "bridge-monitor",
+      "slug": "Turbine",
       "order": 1,
-      "name": "Bridge Monitor",
-      "description": "A fictional sample project that shows how a project card, detail page, tags, technical specifications, links, caption, and project image fit together. Replace each field with your own work.",
-      "tags": ["Python", "Sensors", "Data visualization"],
+      "name": "Turbine",
+      "description": "The objective of this project was to work as a team to design and build a turbine while maximizing power output and reducing cost.",
+      "tags": ["Hardware", "Problem-Solving", "Data visualization"],
       "links": {
         "github": "https://github.com/your-username/your-project",
         "live": { "href": "https://example.com", "label": "Live demo" }
       },
       "captions": {
-        "01-system-diagram.svg": "A neutral sample diagram. Add your own web-ready images to this project's folder."
+        "01-system-diagram.svg": "The final turbine design, generating 5.4 watt-seconds"
       },
-      "status": "prototype",
+      "status": "Finalized",
       "dates": "2026",
       "specs": {
-        "Role": "Your role",
-        "Platform": "Web, hardware, research, or another context"
+        "Role": "Turbine Facilitator",
+        "Platform": "Hardware"
       }
     },
     {
